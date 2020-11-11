@@ -2,10 +2,12 @@
 
 
 ## Goal
-This website is made to visualize 3D designs / scans on the web and to let users give feedback on top of those 3D models.
+This website is made to visualize 3D designs / scans on the web and to let users give feedback on top of those 3D models.<br>
 By doing this it will be easier and faster to share and get feedback on 3D models.
 
-The goal is to make a working website where users can add annotations like in a pdf document only now it will be added in 3d space they will also be able to put text in there or just write text without a annotation. all those annotations and messages will need to be stored in a database so both parties can view and incorporate the feedback and then upload a ew version of the design
+The goal is to make a working website where users can add annotations like in a pdf document only now it will be added in 3d space they will also be able to put text in there or just write text without a annotation.
+
+all those annotations and messages will need to be stored in a database so both parties can view and incorporate the feedback and then upload a new version of the design.
 
 
 
@@ -21,15 +23,19 @@ The tools used for this website are:
 
 ## Examples:
 
-* Basic model viewer
-<img src="https://github.com/sietsenefs/3D-Scan-To-Print-Website/blob/main/readmeIMG/modelviewer_phone_case.PNG" alt="basic model viewer" width="auto" height="300px">
+> * Basic model viewer
+> <img src="https://github.com/sietsenefs/3D-Scan-To-Print-Website/blob/main/readmeIMG/modelviewer_phone_case.PNG" alt="basic model viewer" width="auto" height="300px">
+<br>
+<br>
+
+> * Model viewer showing 3d print (model is really complicated so performance is not great needs to be improved)
+> <img src="https://github.com/sietsenefs/3D-Scan-To-Print-Website/blob/main/readmeIMG/modelviewer_3dprint_benchy.PNG" alt="model viewer showing 3d print" width="auto" height="300px">
+<br>
+<br>
 
 
-* Model viewer showing 3d print (model is really complicated so performance is not great needs to be improved)
-<img src="https://github.com/sietsenefs/3D-Scan-To-Print-Website/blob/main/readmeIMG/modelviewer_3dprint_benchy.PNG" alt="model viewer showing 3d print" width="auto" height="300px">
-
-* Model viewer with multiple tabs for multiple models and a comment / reply system
-<img src="https://github.com/sietsenefs/3D-Scan-To-Print-Website/blob/main/readmeIMG/modelviewer_simple_design.PNG" alt="simple model viewer design" width="auto" height="300px">
+> * Model viewer with multiple tabs for multiple models and a comment / reply system
+> <img src="https://github.com/sietsenefs/3D-Scan-To-Print-Website/blob/main/readmeIMG/modelviewer_simple_design.PNG" alt="simple model viewer design" width="auto" height="300px">
 
 
 ## Task list
