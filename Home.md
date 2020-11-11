@@ -42,7 +42,7 @@ The tools used for this website are:
 
 Here are some things that are already added and what needs to be added in the future
 
-### Genaral
+### General
 - [x] setting up a basic website for 3d models
 - [ ] make custom pages for different projects
 - [ ] make a good designed so the website looks good (first everything needs to be working)
