@@ -14,7 +14,6 @@ all those annotations and messages will need to be stored in a database so both 
 ## Tools
 The tools used for this website are:
 * Programming languages: HTML, CSS, JavaScript and PHP
-* Framework: [Laravel Framework 8.9.0](https://laravel.com/)
 * Library's: [Google Model viewer](https://modelviewer.dev/), [Bootstrap](https://getbootstrap.com/) and [jQuery](https://jquery.com/)
 
 
